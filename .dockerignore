@@ -1,0 +1,12 @@
+.git
+.venv
+_gen
+**/node_modules
+**/__pycache__
+backend/data
+backend/app/web
+docs/screenshots
+docs/kwork
+docs/github
+*.zip
+.env

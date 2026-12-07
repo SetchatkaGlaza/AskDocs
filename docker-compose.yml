@@ -1,0 +1,34 @@
+# Продакшен-вариант: AskDocs + PostgreSQL.
+#   cp .env.example .env    # POLZA_API_KEY, PUBLIC_URL, пароль админки, при желании Telegram
+#   docker compose up -d --build
+# Демо-сайт: http://localhost:8040/demo/, админка: /admin. Снаружи ставьте nginx или Caddy с HTTPS.
+# Потоковые ответы через nginx работают без настройки: сервер отправляет заголовок X-Accel-Buffering: no.
+services:
+  app:
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://askdocs:${POSTGRES_PASSWORD:-askdocs}@db:5432/askdocs
+      DATA_DIR: /data
+    ports: ["8040:8040"]
+    volumes: [files:/data]
+    depends_on:
+      db: { condition: service_healthy }
+    restart: unless-stopped
+
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: askdocs
+      POSTGRES_USER: askdocs
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-askdocs}
+    volumes: [pg:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U askdocs -d askdocs"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+
+volumes:
+  pg:
+  files:

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ПромКаркас - быстровозводимые здания из металлоконструкций в Вологде</title>
+  <meta name="description" content="Демо-сайт вымышленного завода для проекта AskDocs: склады, ангары и автосервисы из металлокаркаса.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f97316'/%3E%3Cpath d='M7 23V13l9-5 9 5v10h-4v-7H11v7z' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <div class="demo-bar">Демонстрационный сайт вымышленной компании. Справа внизу работает ИИ-консультант AskDocs, он отвечает по прайсу и документам ниже. <a href="/admin">Открыть админку</a></div>
+  <header class="top">
+    <a class="logo" href="./"><i>ПК</i><span><b>Пром</b>Каркас</span></a>
+    <nav><a href="#prices">Цены</a><a href="#projects">Объекты</a><a href="#how">Как работаем</a><a href="#docs">Документы</a><a href="faq.html">Вопросы</a></nav>
+    <a class="phone" href="#contacts">8 (8172) 00-00-00<small>пн-пт 9:00-18:00</small></a>
+    <a class="btn" href="#" onclick="window.AskDocs&&AskDocs.ask('Хочу расчёт склада');return false">Расчёт за 1 день</a>
+  </header>
+
+  <section class="hero">
+    <div class="in">
+      <span class="tag">Свой цех металлоконструкций в Вологде</span>
+      <h1>Склады, ангары и автосервисы из металлокаркаса под ключ</h1>
+      <p>Проектируем, изготавливаем и монтируем здания по Вологодской области. Гарантия на металлокаркас 10 лет.</p>
+      <div class="cta">
+        <a class="btn" href="#" onclick="window.AskDocs&&AskDocs.ask('Сколько стоит тёплый склад?');return false">Спросить цену у консультанта</a>
+        <a class="btn ghost" href="docs/price-2026.pdf" target="_blank">Прайс-лист 2026, PDF</a>
+      </div>
+      <div class="facts">
+        <div><b>от 6 900 ₽</b><span>за м² холодного склада</span></div>
+        <div><b>10 лет</b><span>гарантия на каркас</span></div>
+        <div><b>1 день</b><span>на расчёт типового здания</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="prices">
+    <h2>Цены на здания</h2>
+    <p class="lead">Стоимость за квадратный метр площади застройки: каркас и ограждающие конструкции. Фундамент, доставка и монтаж считаются отдельно.</p>
+    <div class="grid">
+      <div class="price"><h3>Холодный склад</h3><p>Каркас, профнастил С21 0,5 мм, пролёт до 18 м</p><div class="sum">от 6 900 ₽ <small>/ м²</small></div></div>
+      <div class="price hl"><h3>Тёплый склад</h3><p>Каркас, сэндвич-панели 100 мм с минватой</p><div class="sum">от 11 800 ₽ <small>/ м²</small></div></div>
+      <div class="price"><h3>Автосервис, бокс</h3><p>Сэндвич-панели 120 мм, секционные ворота</p><div class="sum">от 13 200 ₽ <small>/ м²</small></div></div>
+      <div class="price"><h3>Навес</h3><p>Колонны, фермы, кровля из профнастила С21</p><div class="sum">от 2 900 ₽ <small>/ м²</small></div></div>
+    </div>
+    <p class="note">Цены указаны с НДС 22%. Полный прайс, включая профнастил, сэндвич-панели и монтаж, в разделе «Документы».</p>
+  </section>
+
+  <section class="dark" id="projects">
+    <div class="wrap">
+      <h2>Построенные объекты</h2>
+      <p class="lead">Фото для демонстрации: компания вымышленная, объекты сгенерированы.</p>
+      <div class="grid">
+        <div class="proj"><img src="img/p1.jpg" alt="Монтаж металлокаркаса" loading="lazy"><div><b>Склад 24 x 60 м, Сокол</b><span>Монтаж каркаса за 18 дней</span></div></div>
+        <div class="proj"><img src="img/p2.jpg" alt="Автосервис на 4 поста" loading="lazy"><div><b>Автосервис на 4 поста, Вологда</b><span>Сэндвич-панели 120 мм</span></div></div>
+        <div class="proj"><img src="img/p3.jpg" alt="Тёплый склад внутри" loading="lazy"><div><b>Тёплый склад 1 800 м², Череповец</b><span>Пролёт 24 м, светодиодное освещение</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="how">
+    <h2>Как работаем</h2>
+    <p class="lead">От заявки до сдачи здания без посредников: проект, производство и монтаж делаем сами.</p>
+    <div class="steps">
+      <div class="step"><b>Расчёт</b><span>Типовой склад считаем за 1 рабочий день, сложные здания за 2-3 дня.</span></div>
+      <div class="step"><b>Замер и проект</b><span>Инженер выезжает бесплатно по Вологде и Череповцу. Готовим КМ и КМД.</span></div>
+      <div class="step"><b>Производство</b><span>Металлокаркас варим в своём цехе, профнастил и панели держим на складе.</span></div>
+      <div class="step"><b>Доставка и монтаж</b><span>Своя техника и бригады. Монтаж ведём круглый год.</span></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="docs" style="padding-top:0">
+    <h2>Документы</h2>
+    <p class="lead">Эти файлы загружены в базу знаний консультанта. Он отвечает только по ним и показывает, из какого документа взят ответ.</p>
+    <div class="docs">
+      <a class="doc" href="docs/price-2026.pdf" target="_blank"><i class="pdf">PDF</i><div><b>Прайс-лист 2026</b><span>Здания, профнастил, панели, монтаж</span></div></a>
+      <a class="doc" href="docs/delivery-warranty.docx"><i class="docx">DOCX</i><div><b>Доставка, оплата и гарантия</b><span>Тарифы, НДС, сроки гарантии</span></div></a>
+      <a class="doc" href="docs/stock-terms.xlsx"><i class="xlsx">XLSX</i><div><b>Наличие и сроки</b><span>Остатки на складе, сроки изготовления</span></div></a>
+      <a class="doc" href="faq.html"><i class="web">URL</i><div><b>Частые вопросы</b><span>Страница сайта, добавлена по ссылке</span></div></a>
+    </div>
+    <div class="ask">
+      <div><b>Не нашли ответ?</b><span>Спросите консультанта: он ответит за несколько секунд или передаст вопрос менеджеру.</span></div>
+      <a class="btn" href="#" onclick="window.AskDocs&&AskDocs.open();return false">Задать вопрос</a>
+    </div>
+  </section>
+
+  <footer id="contacts">
+    <div class="wrap">
+      <div><b>ПромКаркас</b><br>Вымышленная компания для демонстрации AskDocs<br>Вологда</div>
+      <div><b>Офис и производство</b><br>пн-пт 9:00-18:00<br>8 (8172) 00-00-00</div>
+      <div><b>AskDocs</b><br>ИИ-консультант по документам компании<br><a href="/admin">Админка</a> · <a href="/docs">API</a></div>
+    </div>
+  </footer>
+
+  <script src="/widget.js" data-bot="promkarkas" async></script>
+</body>
+</html>

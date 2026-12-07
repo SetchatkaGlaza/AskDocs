@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8.3
+pytest-asyncio>=1.0
+fpdf2==2.9.0    # тестовые PDF в test_extract.py и генератор демо-документов tools/make_demo_docs.py
